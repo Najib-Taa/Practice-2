@@ -1,0 +1,3 @@
+1. Mon code calcule la somme totale des prix, trouve le prix le plus élevé et compte combien de prix sont supérieurs à 100.
+2. J'ai été bloqué sur la logique de comparaison pour mettre à jour la variable du prix le plus élevé dans la boucle, j'ai trouvé aussi un probleme d'utilisation du compteur ++ et quelque difficulté au format de la condition if.
+3. J'ai appris à utiliser des compteurs et des structures conditionnelles (if) pour filtrer et analyser les données d'un tableau.
